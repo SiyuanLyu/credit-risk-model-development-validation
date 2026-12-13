@@ -28,7 +28,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-BETA_UR = 0.25          # TODO: estimate, do not hard-code, in the full version
+BETA_UR = 0.25          
 LGD = 0.85
 CCF = 0.50
 LIFE_YEARS, DECAY = 2, 0.9
