@@ -15,9 +15,12 @@ src/
   04_validation.py    SR 11-7 outcomes analysis: discrimination,
                       calibration, PSI stability, benchmarking
   05_cecl_stress.py   macro satellite overlay, 3 supervisory-style scenarios
+  06_ongoing_monitoring.py  simulated production batch, PSI + calibration
+                      tracking, breach escalation
 docs/
   Model_Development_Document.md
   Independent_Validation_Report.md
+  Ongoing_Monitoring_Report.md
 outputs/              metrics, calibration tables, ROC / KS / calibration plots
 data/raw/             UCI dataset + FRED macro series (UNRATE, GDP, HPI, PAYEMS)
 ```
@@ -61,6 +64,11 @@ Baseline results: see `outputs/baseline_results.md`
   validation gate stays fast.
 
 ## Status
-Starter framework with a working baseline. Known open items (also flagged
-in code): estimate the macro satellite coefficient instead of assuming it;
-estimate LGD from data where possible; extend PSI monitoring over time.
+Working baseline with completed development, validation and monitoring
+documentation. The validation report approves the model with conditions,
+led by a mid-risk calibration finding (deciles 6 to 7 underpredict by about
+3 percentage points) requiring recalibration. Known open items (also
+flagged in code and in the validation findings): estimate the macro
+satellite coefficient instead of assuming it; estimate LGD from data where
+possible; extend monitoring to characteristic-level stability and
+decile-level calibration tracking.
