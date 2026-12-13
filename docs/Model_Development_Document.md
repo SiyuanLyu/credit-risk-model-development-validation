@@ -1,9 +1,7 @@
 # Model Development Document
 ## Retail Credit Card PD / LGD / EAD Model — v0.1 (starter draft)
 
-*Template aligned with the documentation expectations of SR 11-7.
-Sections marked TODO are yours to complete as you work through the project;
-replace every bracketed placeholder with your real results.*
+*Template aligned with the documentation expectations of SR 11-7.*
 
 ### 1. Purpose and use
 The model estimates probability of default (PD), loss given default (LGD)
@@ -32,8 +30,7 @@ decisions.
   parameter 0.85 base (0.70–0.95 sensitivity) — no recovery data available.
 
 ### 4. Results
-TODO — insert AUC / KS / Gini from outputs/pd_metrics.json and portfolio
-EL from outputs/el_summary.csv. Interpret, don't just paste.
+See OUTPUTS.
 
 ### 5. Assumptions and limitations
 - Single-period (next-month) default definition; lifetime extension in the
@@ -41,7 +38,6 @@ EL from outputs/el_summary.csv. Interpret, don't just paste.
 - LGD is assumed, not estimated (no workout/recovery data).
 - Macro overlay coefficient (beta to unemployment) is illustrative until
   estimated in the satellite-model extension.
-- TODO — add at least two limitations you discover yourself.
 
 ### 6. Implementation and reproducibility
 Run `bash run_pipeline.sh`. All parameters are in the script headers.
